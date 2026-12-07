@@ -4,7 +4,7 @@
   "go": {
     "image": "golang",
     "tag": "1.27.4-trixie",
-    "digest": "sha256:f18c3d73a184fb0582828510722e723b63a93f7188d11dd223d9be6f6880e65d"
+    "digest": "sha256:0265811751813d84b20ece57dc7af6c2f9832595c5e8dc3d138f05aca9f9bf28"
   },
   "images": {
     "mysql-8.4": {
@@ -14,7 +14,7 @@
       "base": {
         "image": "mysql",
         "tag": "8.4.13",
-        "digest": "sha256:a81d043930e51745522bd5c430961cf8286f0a23f0a9a2a6e0108f7ea71b0902"
+        "digest": "sha256:dda33f32f0a2dce4cdbf3ffc3ea4db2a99d8f3fa4f22ad41986995f5b9fa46e5"
       },
       "packages": {
         "percona-xtrabackup-84": "8.4.0-8.1.el9",
@@ -36,10 +36,10 @@
       "base": {
         "image": "mysql",
         "tag": "9.7.4",
-        "digest": "sha256:df90258da46f6e7ff8574ff84f17618aba0765cac749928299c69fd4e7cb8ad8"
+        "digest": "sha256:c9a3824e69ce61f18b2573ec26639904bd83e772e922439523729983d0d12330"
       },
       "packages": {
-        "percona-xtrabackup-97": "9.7.2-2.1.el9",
+        "percona-xtrabackup-97": "9.7.2-3.1.el9",
         "procps-ng": "3.3.17-15.0.1.el9",
         "iproute": "6.17.0-3.el9",
         "jq": "1.6-21.el9_9"
