@@ -3,8 +3,8 @@
   "sdk": "1.0.0",
   "go": {
     "image": "golang",
-    "tag": "1.27.4-trixie",
-    "digest": "sha256:f18c3d73a184fb0582828510722e723b63a93f7188d11dd223d9be6f6880e65d"
+    "tag": "1.27.5-trixie",
+    "digest": "sha256:9e90ede802d84ae4c908cea5ebd9751386bd5c925d94e51c45b38844341e4e50"
   },
   "images": {
     "mysql-8.4": {
@@ -14,7 +14,7 @@
       "base": {
         "image": "mysql",
         "tag": "8.4.13",
-        "digest": "sha256:a81d043930e51745522bd5c430961cf8286f0a23f0a9a2a6e0108f7ea71b0902"
+        "digest": "sha256:2eefa37102820b382a2655dd5f0d3c237dc9e7101881cf8606f0552b134676ac"
       },
       "packages": {
         "percona-xtrabackup-84": "8.4.0-8.1.el9",
@@ -25,7 +25,7 @@
       "modules": {
         "rclone": {
           "module": "github.com/rclone/rclone",
-          "version": "1.76.0"
+          "version": "1.76.1"
         }
       }
     },
@@ -36,10 +36,10 @@
       "base": {
         "image": "mysql",
         "tag": "9.7.4",
-        "digest": "sha256:df90258da46f6e7ff8574ff84f17618aba0765cac749928299c69fd4e7cb8ad8"
+        "digest": "sha256:2649e23cc0ddb47550b1d4159662390e43a2326a190ae40365479ef94bded9c0"
       },
       "packages": {
-        "percona-xtrabackup-97": "9.7.2-2.1.el9",
+        "percona-xtrabackup-97": "9.7.2-3.1.el9",
         "procps-ng": "3.3.17-15.0.1.el9",
         "iproute": "6.17.0-3.el9",
         "jq": "1.6-21.el9_9"
@@ -47,7 +47,7 @@
       "modules": {
         "rclone": {
           "module": "github.com/rclone/rclone",
-          "version": "1.76.0"
+          "version": "1.76.1"
         }
       }
     }
